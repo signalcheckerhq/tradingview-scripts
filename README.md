@@ -42,6 +42,8 @@ The same checks, without TradingView, run free in the browser at [signalcheckerh
 
 New to the tools? Each one has a short screen-recorded walkthrough (under a minute): [signalcheckerhq.org/tutorials](https://signalcheckerhq.org/tutorials/). Live prices and the highest leverage that survived today's range: [signalcheckerhq.org/markets](https://signalcheckerhq.org/markets/).
 
+Which leverage survived the latest crypto drop on 12 coins, updated twice a day: [Crash Check](https://signalcheckerhq.org/crash-check/). Run a signal channel? [Verified Calls](https://signalcheckerhq.org/verified/) keeps a verified track record of every call you post, checked like Call Checker does.
+
 ## License
 
 [Mozilla Public License 2.0](LICENSE), the default license for open-source scripts on TradingView. © SignalCheckerHQ.
